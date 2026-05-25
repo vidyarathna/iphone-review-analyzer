@@ -1,0 +1,8 @@
+ reviews.db
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.vscode/
+.DS_Store
